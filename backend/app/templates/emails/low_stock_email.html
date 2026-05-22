@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .email-container { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: auto; border: 1px solid #eee; padding: 20px; }
+        .header { background-color: #f8d7da; color: #721c24; padding: 10px; text-align: center; border-radius: 5px; }
+        .critical { color: #dc3545; font-weight: bold; }
+        .table { width: 100%; margin: 20px 0; border-collapse: collapse; }
+        .table td { padding: 8px; border-bottom: 1px solid #eee; }
+        .label { font-weight: bold; width: 40%; }
+        .button { display: inline-block; padding: 10px 20px; background-color: #007bff; color: #ffffff !important; text-decoration: none; border-radius: 5px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <h2>⚠️ Inventory Alert: {{ tenant_name }}</h2>
+        </div>
+        
+        <p>The following product has reached a <strong>{{ status }}</strong> level:</p>
+        
+        <table class="table">
+            <tr><td class="label">Product:</td><td>{{ product_name }}</td></tr>
+            <tr><td class="label">SKU:</td><td><code>{{ sku }}</code></td></tr>
+            <tr><td class="label">Current Stock:</td><td class="critical">{{ available_quantity }} units</td></tr>
+            <tr><td class="label">Reorder Point:</td><td>{{ reorder_point }} units</td></tr>
+            <tr><td class="label">Supplier:</td><td>{{ supplier_name }}</td></tr>
+        </table>
+
+        <p><strong>Action Required:</strong> Please restock this item immediately to avoid shipping delays.</p>
+        
+    </div>
+</body>
+</html>

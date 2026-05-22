@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.egg
+
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.whl
+
+
+# IDEs and editors
+.idea/  # For PyCharm/IntelliJ
+.vscode/  # For VS Code (only local settings, you may want to share some config)
+*.swp
+
+
+# Unit test and coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.rpt2_cache/
+.pytest_cache/
+
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+
+# Sensitive files/credentials (optional, project-specific)
+.env
+*.key
+*.pem
